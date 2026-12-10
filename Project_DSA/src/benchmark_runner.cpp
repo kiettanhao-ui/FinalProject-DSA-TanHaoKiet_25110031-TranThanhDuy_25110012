@@ -155,5 +155,6 @@ int main() {
     outFile.close();
 
     cout << "\n>>> DA XUAT TOAN BO KET QUA TUAN 4 VAO FILE benchmark_result.txt! <<<\n";
+  cout<<"con me may";
     return 0;
 }
